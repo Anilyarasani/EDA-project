@@ -1,0 +1,39 @@
+# ==============================
+# Ignore VS Code settings
+# ==============================
+.vscode/
+
+# ==============================
+# Ignore Python cache and bytecode
+# ==============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# ==============================
+# Ignore temporary files
+# ==============================
+*.tmp
+*.log
+
+# ==============================
+# Ignore system files
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# Ignore Jupyter checkpoints (if any)
+# ==============================
+.ipynb_checkpoints/
+
+# ==============================
+# Ignore OneDrive temp files
+# ==============================
+~$*
+
+# ==============================
+# Keep your project files:
+# code/ dataset/ plots/
+# ==============================
